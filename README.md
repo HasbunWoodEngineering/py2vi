@@ -101,6 +101,7 @@ You can, of course, use your favorite LLM to generate Python code compatible wit
 > Generate a Python module compatible with py2vi. Follow these requirements:
 >
 > * Define functions at the module level.
+> * Give every function a docstring describing what it does.
 > * Give every function at least one input parameter. Use only ordinary parameters (no positional-only or keyword-only parameters, `*args`, or `**kwargs`).
 > * Use explicit type annotations for all input parameters. Give every function at least one output value and an explicit return type annotation. Do not use `-> None`.
 > * Supported scalar types: `int`, `float`, `bool`, `str`, `np.bool_`, `np.int8`, `np.int16`, `np.int32`, `np.int64`, `np.uint8`, `np.uint16`, `np.uint32`, `np.uint64`, `np.float32`, `np.float64`, and `np.str_`.
@@ -119,6 +120,7 @@ The following sections describe these requirements in more detail.
 
 * The source code must be provided as a `.py` file.
 * Functions must be defined at the module level.
+* Every function must have a docstring describing what it does.
 * Every function must have at least one input parameter.
 * Functions must use only ordinary parameters. Positional-only (`/`), keyword-only (`*`), `*args`, and `**kwargs` parameters are not supported.
 * All function input parameters must have explicit type annotations.
@@ -153,6 +155,7 @@ py2vi supports Python lists and NumPy arrays, including multidimensional arrays.
 
 ```python
 def process_values(values: list[float]) -> list[float]:
+    """Double each value in the list."""
     return [value * 2 for value in values]
 ```
 
@@ -160,6 +163,7 @@ Nested lists are also supported:
 
 ```python
 def process_matrix(matrix: list[list[float]]) -> list[list[float]]:
+    """Return the matrix unchanged."""
     return matrix
 ```
 
@@ -173,6 +177,7 @@ import numpy as np
 def process_array(
     values: np.ndarray[tuple[int, int], np.dtype[np.float64]]
 ) -> np.ndarray[tuple[int, int], np.dtype[np.float64]]:
+    """Double each value in the two-dimensional array."""
     return values * 2
 ```
 
@@ -190,6 +195,7 @@ class Measurement(TypedDict):
     valid: bool
 
 def evaluate(measurement: Measurement) -> Measurement:
+    """Return the measurement unchanged."""
     return measurement
 ```
 
@@ -207,6 +213,7 @@ Every function must return at least one value. A function may return a single va
 
 ```python
 def add(a: int, b: int) -> int:
+    """Return the sum of two integers."""
     return a + b
 ```
 
@@ -216,6 +223,7 @@ Use a tuple annotation to define multiple outputs.
 
 ```python
 def calculate(a: float, b: float) -> tuple[float, float]:
+    """Return the sum and difference of two numbers."""
     return a + b, a - b
 ```
 

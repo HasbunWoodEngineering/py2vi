@@ -37,6 +37,10 @@ RUN cd /opt; uv sync
 
 # Add environment variable for py2vi
 ENV py2vi_global_venv="/opt/.venv"
+
+# Add environment variable for test of reading environment variables
+ENV PY2VI_TEST_ENV_VAR="py2vi test environment value"
+
 # ------------------------------------------------------------
 # Install VIPM
 # ------------------------------------------------------------

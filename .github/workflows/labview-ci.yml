@@ -7,6 +7,15 @@ on:
       paths:
       - "labview/**"
       - "python/**"
+      - ".github/workflows/**"
+
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "labview/**"
+      - "python/**"
+      - ".github/workflows/**"
 
 jobs:
   static-code-analysis:

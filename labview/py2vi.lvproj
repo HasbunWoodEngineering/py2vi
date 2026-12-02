@@ -68,7 +68,6 @@
 			<Property Name="NI.SortType" Type="Int">0</Property>
 			<Item Name="File execution not authorized--error.vi" Type="VI" URL="../Custom Errors/File execution not authorized--error.vi"/>
 			<Item Name="Invalid Data Type--error.vi" Type="VI" URL="../Custom Errors/Invalid Data Type--error.vi"/>
-			<Item Name="Invalid Environment Variable--error.vi" Type="VI" URL="../Custom Errors/Invalid Environment Variable--error.vi"/>
 			<Item Name="Invalid project element extension--error.vi" Type="VI" URL="../Custom Errors/Invalid project element extension--error.vi"/>
 			<Item Name="Invalid Venv Path--error.vi" Type="VI" URL="../Custom Errors/Invalid Venv Path--error.vi"/>
 			<Item Name="LabVIEW CLI argument missing--error.vi" Type="VI" URL="../Custom Errors/LabVIEW CLI argument missing--error.vi"/>

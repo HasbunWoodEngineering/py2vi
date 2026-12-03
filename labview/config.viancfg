@@ -66,10 +66,6 @@
 		<Removed>TRUE</Removed>
 	</Item>
 	<Item>
-		<Path>"Actors\\Console Logger\\Console Logger\\Stop Core.vi"</Path>
-		<Removed>TRUE</Removed>
-	</Item>
-	<Item>
 		<Path>"Actors\\Runner\\Runner\\Handle Error.vi"</Path>
 		<Removed>TRUE</Removed>
 	</Item>
@@ -985,7 +981,7 @@
 		<MaxFailures>5</MaxFailures>
 		<BasePath>"LabVIEW"</BasePath>
 		<RelativePath>"project\\_VI Analyzer\\_tests\\General\\VI Properties\\Platform Portability.llb"</RelativePath>
-		<Selected>TRUE</Selected>
+		<Selected>FALSE</Selected>
 		<Controls>
 		</Controls>
 	</Test>

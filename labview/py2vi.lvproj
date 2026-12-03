@@ -102,6 +102,7 @@
 			<Item Name="Mock IFile Manager.lvclass" Type="LVClass" URL="../Mocks/Mock IFile Manager/Mock IFile Manager.lvclass"/>
 			<Item Name="Mock IPython Caller.lvclass" Type="LVClass" URL="../Mocks/Mock IPython Caller/Mock IPython Caller.lvclass"/>
 			<Item Name="Mock IProject Manager.lvclass" Type="LVClass" URL="../Mocks/Mock IProject Manager/Mock IProject Manager.lvclass"/>
+			<Item Name="Mock IPython Session Manager.lvclass" Type="LVClass" URL="../Mocks/Mock IPython Session Manager/Mock IPython Session Manager.lvclass"/>
 		</Item>
 		<Item Name="Support" Type="Folder">
 			<Property Name="NI.SortType" Type="Int">0</Property>

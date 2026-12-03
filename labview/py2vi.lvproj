@@ -36,6 +36,7 @@
 			<Item Name="Numeric.lvclass" Type="LVClass" URL="../Classes/Numeric/Numeric.lvclass"/>
 			<Item Name="Project Manager.lvclass" Type="LVClass" URL="../Classes/Project Manager/Project Manager.lvclass"/>
 			<Item Name="Python Caller.lvclass" Type="LVClass" URL="../Classes/Python Caller/Python Caller.lvclass"/>
+			<Item Name="Python Session Manager.lvclass" Type="LVClass" URL="../Classes/Python Session Manager/Python Session Manager.lvclass"/>
 			<Item Name="String.lvclass" Type="LVClass" URL="../Classes/String/String.lvclass"/>
 			<Item Name="Type Definition.lvclass" Type="LVClass" URL="../Classes/Type Definition/Type Definition.lvclass"/>
 			<Item Name="Virtual Instrument.lvclass" Type="LVClass" URL="../Classes/Virtual Instrument/Virtual Instrument.lvclass"/>
@@ -75,6 +76,7 @@
 			<Item Name="Project Item Not Found--error.vi" Type="VI" URL="../Custom Errors/Project Item Not Found--error.vi"/>
 			<Item Name="Python executable does not exist--error.vi" Type="VI" URL="../Custom Errors/Python executable does not exist--error.vi"/>
 			<Item Name="Target must be a directory--error.vi" Type="VI" URL="../Custom Errors/Target must be a directory--error.vi"/>
+			<Item Name="Venv does not exist--error.vi" Type="VI" URL="../Custom Errors/Venv does not exist--error.vi"/>
 		</Item>
 		<Item Name="Interfaces" Type="Folder">
 			<Property Name="NI.SortType" Type="Int">0</Property>
@@ -88,6 +90,7 @@
 			<Item Name="ILV File Creator.lvclass" Type="LVClass" URL="../Interfaces/ILV File Creator/ILV File Creator.lvclass"/>
 			<Item Name="IProject Manager.lvclass" Type="LVClass" URL="../Interfaces/IProject Manager/IProject Manager.lvclass"/>
 			<Item Name="IPython Caller.lvclass" Type="LVClass" URL="../Interfaces/IPython Caller/IPython Caller.lvclass"/>
+			<Item Name="IPython Session Manager.lvclass" Type="LVClass" URL="../Interfaces/IPython Session Manager/IPython Session Manager.lvclass"/>
 			<Item Name="IRunner.lvlib" Type="Library" URL="../Interfaces/IRunner/IRunner.lvlib"/>
 		</Item>
 		<Item Name="Launchers" Type="Folder">
@@ -111,12 +114,14 @@
 			<Item Name="Generate Paths And Strings.vi" Type="VI" URL="../Type Definitions/Generate Paths And Strings.vi"/>
 			<Item Name="Generate Type Definition Filename.vi" Type="VI" URL="../Support/Generate Type Definition Filename.vi"/>
 			<Item Name="Generate VI Name.vi" Type="VI" URL="../Support/Generate VI Name.vi"/>
+			<Item Name="Get Active Venv.vi" Type="VI" URL="../Support/Get Active Venv.vi"/>
 			<Item Name="Get Python Version from Venv.vi" Type="VI" URL="../Support/Get Python Version from Venv.vi"/>
 			<Item Name="Index Project Item by Name.vi" Type="VI" URL="../Classes/Project Manager/Index Project Item by Name.vi"/>
 			<Item Name="Initialize Interfaces for Runner.vi" Type="VI" URL="../Support/Initialize Interfaces for Runner.vi"/>
 			<Item Name="Make Path Relative.vi" Type="VI" URL="../Support/Make Path Relative.vi"/>
 			<Item Name="Open Venv Session.vi" Type="VI" URL="../Support/Open Venv Session.vi"/>
 			<Item Name="Parse LabVIEWCLI Argument.vi" Type="VI" URL="../Support/Parse LabVIEWCLI Argument.vi"/>
+			<Item Name="Python Session Manager FGV.vi" Type="VI" URL="../Support/Python Session Manager FGV.vi"/>
 			<Item Name="Read Environment Variable.vi" Type="VI" URL="../Support/Read Environment Variable.vi"/>
 			<Item Name="Shorten Path for Display.vi" Type="VI" URL="../Support/Shorten Path for Display.vi"/>
 			<Item Name="String to Build Version.vi" Type="VI" URL="../Support/String to Build Version.vi"/>
@@ -131,6 +136,7 @@
 			<Item Name="Runner Unit Test - Create Files.lvclass" Type="LVClass" URL="../Tests/Runner Unit Test - Create Files/Runner Unit Test - Create Files.lvclass"/>
 			<Item Name="Runner Unit Test - Clean Project.lvclass" Type="LVClass" URL="../Tests/Runner Unit Test - Clean Project/Runner Unit Test - Clean Project.lvclass"/>
 			<Item Name="Runner Unit Test - Add Files to Project.lvclass" Type="LVClass" URL="../Tests/Runner Unit Test - Add Files to Project/Runner Unit Test - Add Files to Project.lvclass"/>
+			<Item Name="Python Session Management.lvclass" Type="LVClass" URL="../Tests/Python Session Management/Python Session Management.lvclass"/>
 		</Item>
 		<Item Name="Type Definitions" Type="Folder">
 			<Item Name="Analysis Output--cluster.ctl" Type="VI" URL="../Type Definitions/Analysis Output--cluster.ctl"/>
@@ -143,6 +149,7 @@
 			<Item Name="Paths And Strings--cluster.ctl" Type="VI" URL="../Type Definitions/Paths And Strings--cluster.ctl"/>
 			<Item Name="Type Definition--cluster.ctl" Type="VI" URL="../Type Definitions/Type Definition--cluster.ctl"/>
 			<Item Name="Type Definition Template--cluster.ctl" Type="VI" URL="../Type Definitions/Type Definition Template--cluster.ctl"/>
+			<Item Name="Python Session Manager FGV Actions--enum.ctl" Type="VI" URL="../Type Definitions/Python Session Manager FGV Actions--enum.ctl"/>
 		</Item>
 		<Item Name="Function VI Template.vi" Type="VI" URL="../Function VI Template.vi"/>
 		<Item Name="Package Dependencies" Type="IIO Ladder Diagram">

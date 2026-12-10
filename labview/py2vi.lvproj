@@ -115,12 +115,10 @@
 			<Item Name="Generate Paths And Strings.vi" Type="VI" URL="../Type Definitions/Generate Paths And Strings.vi"/>
 			<Item Name="Generate Type Definition Filename.vi" Type="VI" URL="../Support/Generate Type Definition Filename.vi"/>
 			<Item Name="Generate VI Name.vi" Type="VI" URL="../Support/Generate VI Name.vi"/>
-			<Item Name="Get Active Venv.vi" Type="VI" URL="../Support/Get Active Venv.vi"/>
 			<Item Name="Get Python Version from Venv.vi" Type="VI" URL="../Support/Get Python Version from Venv.vi"/>
 			<Item Name="Index Project Item by Name.vi" Type="VI" URL="../Classes/Project Manager/Index Project Item by Name.vi"/>
 			<Item Name="Initialize Interfaces for Runner.vi" Type="VI" URL="../Support/Initialize Interfaces for Runner.vi"/>
 			<Item Name="Make Path Relative.vi" Type="VI" URL="../Support/Make Path Relative.vi"/>
-			<Item Name="Open Venv Session.vi" Type="VI" URL="../Support/Open Venv Session.vi"/>
 			<Item Name="Parse LabVIEWCLI Argument.vi" Type="VI" URL="../Support/Parse LabVIEWCLI Argument.vi"/>
 			<Item Name="Python Session Manager FGV.vi" Type="VI" URL="../Support/Python Session Manager FGV.vi"/>
 			<Item Name="Read Environment Variable.vi" Type="VI" URL="../Support/Read Environment Variable.vi"/>
@@ -151,6 +149,10 @@
 			<Item Name="Type Definition--cluster.ctl" Type="VI" URL="../Type Definitions/Type Definition--cluster.ctl"/>
 			<Item Name="Type Definition Template--cluster.ctl" Type="VI" URL="../Type Definitions/Type Definition Template--cluster.ctl"/>
 			<Item Name="Python Session Manager FGV Actions--enum.ctl" Type="VI" URL="../Type Definitions/Python Session Manager FGV Actions--enum.ctl"/>
+		</Item>
+		<Item Name="Palette" Type="Folder">
+			<Item Name="Open Venv Session.vi" Type="VI" URL="../Palette/Open Venv Session.vi"/>
+			<Item Name="Close Venv Session.vi" Type="VI" URL="../Palette/Close Venv Session.vi"/>
 		</Item>
 		<Item Name="Function VI Template.vi" Type="VI" URL="../Function VI Template.vi"/>
 		<Item Name="Package Dependencies" Type="IIO Ladder Diagram">

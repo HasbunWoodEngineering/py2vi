@@ -111,5 +111,5 @@ jobs:
               -v "${PWD}/python/generate_adapter.py:/workspace/python/generate_adapter.py" `
               -v "${PWD}/python/tests/dummy_module.py:/workspace/python/tests/dummy_module.py" `
               -v "${PWD}/python/templates:/workspace/python/templates" `
-              py2vi-labview-ci bash -c 'LabVIEWCLI -LabVIEWPath "$LABVIEW_PATH" -OperationName RunVI -VIPath /workspace/labview/Launchers/py2vi-lvcli.vi -module /workspace/python/tests/dummy_module.py -output /tmp -log-file /tmp/py2vi_log.txt -Headless; cat /tmp/py2vi_log.txt; LabVIEWCLI -LabVIEWPath "$LABVIEW_PATH" -OperationName ExecuteBuildSpec -ProjectPath /tmp/dummy_module/dummy_module.lvproj -Headless'
+              py2vi-labview-ci bash /workspace/labview/Scripts/ci-run.sh
 

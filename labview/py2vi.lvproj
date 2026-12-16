@@ -36,7 +36,6 @@
 			<Item Name="Numeric.lvclass" Type="LVClass" URL="../Classes/Numeric/Numeric.lvclass"/>
 			<Item Name="Project Manager.lvclass" Type="LVClass" URL="../Classes/Project Manager/Project Manager.lvclass"/>
 			<Item Name="Python Caller.lvclass" Type="LVClass" URL="../Classes/Python Caller/Python Caller.lvclass"/>
-			<Item Name="Python Session Manager.lvclass" Type="LVClass" URL="../Classes/Python Session Manager/Python Session Manager.lvclass"/>
 			<Item Name="String.lvclass" Type="LVClass" URL="../Classes/String/String.lvclass"/>
 			<Item Name="Type Definition.lvclass" Type="LVClass" URL="../Classes/Type Definition/Type Definition.lvclass"/>
 			<Item Name="Virtual Instrument.lvclass" Type="LVClass" URL="../Classes/Virtual Instrument/Virtual Instrument.lvclass"/>
@@ -90,7 +89,6 @@
 			<Item Name="ILV File Creator.lvclass" Type="LVClass" URL="../Interfaces/ILV File Creator/ILV File Creator.lvclass"/>
 			<Item Name="IProject Manager.lvclass" Type="LVClass" URL="../Interfaces/IProject Manager/IProject Manager.lvclass"/>
 			<Item Name="IPython Caller.lvclass" Type="LVClass" URL="../Interfaces/IPython Caller/IPython Caller.lvclass"/>
-			<Item Name="IPython Session Manager.lvclass" Type="LVClass" URL="../Interfaces/IPython Session Manager/IPython Session Manager.lvclass"/>
 			<Item Name="IRunner.lvlib" Type="Library" URL="../Interfaces/IRunner/IRunner.lvlib"/>
 		</Item>
 		<Item Name="Launchers" Type="Folder">
@@ -102,7 +100,6 @@
 			<Item Name="Mock IFile Manager.lvclass" Type="LVClass" URL="../Mocks/Mock IFile Manager/Mock IFile Manager.lvclass"/>
 			<Item Name="Mock IPython Caller.lvclass" Type="LVClass" URL="../Mocks/Mock IPython Caller/Mock IPython Caller.lvclass"/>
 			<Item Name="Mock IProject Manager.lvclass" Type="LVClass" URL="../Mocks/Mock IProject Manager/Mock IProject Manager.lvclass"/>
-			<Item Name="Mock IPython Session Manager.lvclass" Type="LVClass" URL="../Mocks/Mock IPython Session Manager/Mock IPython Session Manager.lvclass"/>
 		</Item>
 		<Item Name="Support" Type="Folder">
 			<Property Name="NI.SortType" Type="Int">0</Property>

@@ -149,6 +149,7 @@
 			<Item Name="Type Definition--cluster.ctl" Type="VI" URL="../Type Definitions/Type Definition--cluster.ctl"/>
 			<Item Name="Type Definition Template--cluster.ctl" Type="VI" URL="../Type Definitions/Type Definition Template--cluster.ctl"/>
 			<Item Name="Python Session Manager FGV Actions--enum.ctl" Type="VI" URL="../Type Definitions/Python Session Manager FGV Actions--enum.ctl"/>
+			<Item Name="Dependency Information--cluster.ctl" Type="VI" URL="../Type Definitions/Dependency Information--cluster.ctl"/>
 		</Item>
 		<Item Name="Palette" Type="Folder">
 			<Item Name="Open Venv Session.vi" Type="VI" URL="../Palette/Open Venv Session.vi"/>

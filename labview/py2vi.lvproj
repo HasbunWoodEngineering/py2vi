@@ -75,6 +75,7 @@
 			<Item Name="Project Item Not Found--error.vi" Type="VI" URL="../Custom Errors/Project Item Not Found--error.vi"/>
 			<Item Name="Python executable does not exist--error.vi" Type="VI" URL="../Custom Errors/Python executable does not exist--error.vi"/>
 			<Item Name="Target must be a directory--error.vi" Type="VI" URL="../Custom Errors/Target must be a directory--error.vi"/>
+			<Item Name="Venv does not exist--error.vi" Type="VI" URL="../Custom Errors/Venv does not exist--error.vi"/>
 		</Item>
 		<Item Name="Interfaces" Type="Folder">
 			<Property Name="NI.SortType" Type="Int">0</Property>
@@ -108,15 +109,19 @@
 			<Item Name="Filter Subfolders.vi" Type="VI" URL="../Support/Filter Subfolders.vi"/>
 			<Item Name="Generate Log Entry.vi" Type="VI" URL="../Support/Generate Log Entry.vi"/>
 			<Item Name="Generate Parameters Typedef Name.vi" Type="VI" URL="../Support/Generate Parameters Typedef Name.vi"/>
-			<Item Name="Generate Paths And Strings.vi" Type="VI" URL="../Type Definitions/Generate Paths And Strings.vi"/>
+			<Item Name="Generate Paths And Strings.vi" Type="VI" URL="../Support/Generate Paths And Strings.vi"/>
 			<Item Name="Generate Type Definition Filename.vi" Type="VI" URL="../Support/Generate Type Definition Filename.vi"/>
 			<Item Name="Generate VI Name.vi" Type="VI" URL="../Support/Generate VI Name.vi"/>
+			<Item Name="Get Class Constant Dependencies.vi" Type="VI" URL="../Support/Get Class Constant Dependencies.vi"/>
+			<Item Name="Get Class SubVI Dependencies.vi" Type="VI" URL="../Support/Get Class SubVI Dependencies.vi"/>
+			<Item Name="Get Control Dependencies.vi" Type="VI" URL="../Support/Get Control Dependencies.vi"/>
+			<Item Name="Get Names of VI Objects.vi" Type="VI" URL="../Support/Get Names of VI Objects.vi"/>
 			<Item Name="Get Python Version from Venv.vi" Type="VI" URL="../Support/Get Python Version from Venv.vi"/>
 			<Item Name="Index Project Item by Name.vi" Type="VI" URL="../Classes/Project Manager/Index Project Item by Name.vi"/>
 			<Item Name="Initialize Interfaces for Runner.vi" Type="VI" URL="../Support/Initialize Interfaces for Runner.vi"/>
 			<Item Name="Make Path Relative.vi" Type="VI" URL="../Support/Make Path Relative.vi"/>
-			<Item Name="Open Venv Session.vi" Type="VI" URL="../Support/Open Venv Session.vi"/>
 			<Item Name="Parse LabVIEWCLI Argument.vi" Type="VI" URL="../Support/Parse LabVIEWCLI Argument.vi"/>
+			<Item Name="Python Session Manager FGV.vi" Type="VI" URL="../Support/Python Session Manager FGV.vi"/>
 			<Item Name="Read Environment Variable.vi" Type="VI" URL="../Support/Read Environment Variable.vi"/>
 			<Item Name="Shorten Path for Display.vi" Type="VI" URL="../Support/Shorten Path for Display.vi"/>
 			<Item Name="String to Build Version.vi" Type="VI" URL="../Support/String to Build Version.vi"/>
@@ -131,18 +136,27 @@
 			<Item Name="Runner Unit Test - Create Files.lvclass" Type="LVClass" URL="../Tests/Runner Unit Test - Create Files/Runner Unit Test - Create Files.lvclass"/>
 			<Item Name="Runner Unit Test - Clean Project.lvclass" Type="LVClass" URL="../Tests/Runner Unit Test - Clean Project/Runner Unit Test - Clean Project.lvclass"/>
 			<Item Name="Runner Unit Test - Add Files to Project.lvclass" Type="LVClass" URL="../Tests/Runner Unit Test - Add Files to Project/Runner Unit Test - Add Files to Project.lvclass"/>
+			<Item Name="Python Session Management.lvclass" Type="LVClass" URL="../Tests/Python Session Management/Python Session Management.lvclass"/>
 		</Item>
 		<Item Name="Type Definitions" Type="Folder">
+			<Property Name="NI.SortType" Type="Int">0</Property>
 			<Item Name="Analysis Output--cluster.ctl" Type="VI" URL="../Type Definitions/Analysis Output--cluster.ctl"/>
 			<Item Name="Containers--enum.ctl" Type="VI" URL="../Type Definitions/Containers--enum.ctl"/>
+			<Item Name="Control Dependency--cluster.ctl" Type="VI" URL="../Type Definitions/Control Dependency--cluster.ctl"/>
 			<Item Name="Data types--enum.ctl" Type="VI" URL="../Type Definitions/Data types--enum.ctl"/>
+			<Item Name="Dependency Information--cluster.ctl" Type="VI" URL="../Type Definitions/Dependency Information--cluster.ctl"/>
 			<Item Name="Function--cluster.ctl" Type="VI" URL="../Type Definitions/Function--cluster.ctl"/>
 			<Item Name="Log Entry--cluster.ctl" Type="VI" URL="../Type Definitions/Log Entry--cluster.ctl"/>
 			<Item Name="Parameter Mode--enum.ctl" Type="VI" URL="../Type Definitions/Parameter Mode--enum.ctl"/>
 			<Item Name="Parameter--cluster.ctl" Type="VI" URL="../Type Definitions/Parameter--cluster.ctl"/>
 			<Item Name="Paths And Strings--cluster.ctl" Type="VI" URL="../Type Definitions/Paths And Strings--cluster.ctl"/>
-			<Item Name="Type Definition--cluster.ctl" Type="VI" URL="../Type Definitions/Type Definition--cluster.ctl"/>
+			<Item Name="Python Session Manager FGV Actions--enum.ctl" Type="VI" URL="../Type Definitions/Python Session Manager FGV Actions--enum.ctl"/>
 			<Item Name="Type Definition Template--cluster.ctl" Type="VI" URL="../Type Definitions/Type Definition Template--cluster.ctl"/>
+			<Item Name="Type Definition--cluster.ctl" Type="VI" URL="../Type Definitions/Type Definition--cluster.ctl"/>
+		</Item>
+		<Item Name="Palette" Type="Folder">
+			<Item Name="Open Venv Session.vi" Type="VI" URL="../Palette/Open Venv Session.vi"/>
+			<Item Name="Close Venv Session.vi" Type="VI" URL="../Palette/Close Venv Session.vi"/>
 		</Item>
 		<Item Name="Function VI Template.vi" Type="VI" URL="../Function VI Template.vi"/>
 		<Item Name="Package Dependencies" Type="IIO Ladder Diagram">

@@ -114,7 +114,7 @@
 			<Item Name="Generate VI Name.vi" Type="VI" URL="../Support/Generate VI Name.vi"/>
 			<Item Name="Get Class Constant Dependencies.vi" Type="VI" URL="../Support/Get Class Constant Dependencies.vi"/>
 			<Item Name="Get Class SubVI Dependencies.vi" Type="VI" URL="../Support/Get Class SubVI Dependencies.vi"/>
-			<Item Name="Get Paths of VI Objects.vi" Type="VI" URL="../Support/Get Paths of VI Objects.vi"/>
+			<Item Name="Get Names of VI Objects.vi" Type="VI" URL="../Support/Get Names of VI Objects.vi"/>
 			<Item Name="Get Python Version from Venv.vi" Type="VI" URL="../Support/Get Python Version from Venv.vi"/>
 			<Item Name="Index Project Item by Name.vi" Type="VI" URL="../Classes/Project Manager/Index Project Item by Name.vi"/>
 			<Item Name="Initialize Interfaces for Runner.vi" Type="VI" URL="../Support/Initialize Interfaces for Runner.vi"/>

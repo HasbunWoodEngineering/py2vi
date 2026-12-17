@@ -114,6 +114,7 @@
 			<Item Name="Generate VI Name.vi" Type="VI" URL="../Support/Generate VI Name.vi"/>
 			<Item Name="Get Class Constant Dependencies.vi" Type="VI" URL="../Support/Get Class Constant Dependencies.vi"/>
 			<Item Name="Get Class SubVI Dependencies.vi" Type="VI" URL="../Support/Get Class SubVI Dependencies.vi"/>
+			<Item Name="Get Control Dependencies.vi" Type="VI" URL="../Support/Get Control Dependencies.vi"/>
 			<Item Name="Get Names of VI Objects.vi" Type="VI" URL="../Support/Get Names of VI Objects.vi"/>
 			<Item Name="Get Python Version from Venv.vi" Type="VI" URL="../Support/Get Python Version from Venv.vi"/>
 			<Item Name="Index Project Item by Name.vi" Type="VI" URL="../Classes/Project Manager/Index Project Item by Name.vi"/>
@@ -138,18 +139,20 @@
 			<Item Name="Python Session Management.lvclass" Type="LVClass" URL="../Tests/Python Session Management/Python Session Management.lvclass"/>
 		</Item>
 		<Item Name="Type Definitions" Type="Folder">
+			<Property Name="NI.SortType" Type="Int">0</Property>
 			<Item Name="Analysis Output--cluster.ctl" Type="VI" URL="../Type Definitions/Analysis Output--cluster.ctl"/>
 			<Item Name="Containers--enum.ctl" Type="VI" URL="../Type Definitions/Containers--enum.ctl"/>
+			<Item Name="Control Dependency--cluster.ctl" Type="VI" URL="../Type Definitions/Control Dependency--cluster.ctl"/>
 			<Item Name="Data types--enum.ctl" Type="VI" URL="../Type Definitions/Data types--enum.ctl"/>
+			<Item Name="Dependency Information--cluster.ctl" Type="VI" URL="../Type Definitions/Dependency Information--cluster.ctl"/>
 			<Item Name="Function--cluster.ctl" Type="VI" URL="../Type Definitions/Function--cluster.ctl"/>
 			<Item Name="Log Entry--cluster.ctl" Type="VI" URL="../Type Definitions/Log Entry--cluster.ctl"/>
 			<Item Name="Parameter Mode--enum.ctl" Type="VI" URL="../Type Definitions/Parameter Mode--enum.ctl"/>
 			<Item Name="Parameter--cluster.ctl" Type="VI" URL="../Type Definitions/Parameter--cluster.ctl"/>
 			<Item Name="Paths And Strings--cluster.ctl" Type="VI" URL="../Type Definitions/Paths And Strings--cluster.ctl"/>
-			<Item Name="Type Definition--cluster.ctl" Type="VI" URL="../Type Definitions/Type Definition--cluster.ctl"/>
-			<Item Name="Type Definition Template--cluster.ctl" Type="VI" URL="../Type Definitions/Type Definition Template--cluster.ctl"/>
 			<Item Name="Python Session Manager FGV Actions--enum.ctl" Type="VI" URL="../Type Definitions/Python Session Manager FGV Actions--enum.ctl"/>
-			<Item Name="Dependency Information--cluster.ctl" Type="VI" URL="../Type Definitions/Dependency Information--cluster.ctl"/>
+			<Item Name="Type Definition Template--cluster.ctl" Type="VI" URL="../Type Definitions/Type Definition Template--cluster.ctl"/>
+			<Item Name="Type Definition--cluster.ctl" Type="VI" URL="../Type Definitions/Type Definition--cluster.ctl"/>
 		</Item>
 		<Item Name="Palette" Type="Folder">
 			<Item Name="Open Venv Session.vi" Type="VI" URL="../Palette/Open Venv Session.vi"/>

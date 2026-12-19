@@ -158,6 +158,9 @@
 			<Item Name="Open Venv Session.vi" Type="VI" URL="../Palette/Open Venv Session.vi"/>
 			<Item Name="Close Venv Session.vi" Type="VI" URL="../Palette/Close Venv Session.vi"/>
 		</Item>
+		<Item Name="CI" Type="Folder">
+			<Item Name="Build VIPB.vi" Type="VI" URL="../CI/Build VIPB.vi"/>
+		</Item>
 		<Item Name="Function VI Template.vi" Type="VI" URL="../Function VI Template.vi"/>
 		<Item Name="Package Dependencies" Type="IIO Ladder Diagram">
 			<Property Name="NI.SortType" Type="Int">0</Property>

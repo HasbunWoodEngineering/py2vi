@@ -107,6 +107,7 @@ jobs:
 
             docker run --rm `
               -v "${PWD}/labview:/workspace/labview/" `
+              -v "${PWD}/end-2-end Test:/workspace/end-2-end Test/" `
               -v "${PWD}/python/analyze.py:/workspace/python/analyze.py" `
               -v "${PWD}/python/generate_adapter.py:/workspace/python/generate_adapter.py" `
               -v "${PWD}/python/tests/dummy_module.py:/workspace/python/tests/dummy_module.py" `

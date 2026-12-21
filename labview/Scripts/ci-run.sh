@@ -30,7 +30,7 @@ if [ "$exit_code" -ne 0 ]; then
   exit "$exit_code"
 fi
 
-cp "/tmp/builds/dummy_module/Python Module PPL/"* \
+cp -r "/tmp/builds/dummy_module/Python Module PPL/"* \
   "/workspace/end-2-end Test/PPL/"
 exit_code=$?
 

@@ -4,6 +4,7 @@ import numpy as np
 import qrcode
 from scipy import ndimage, signal
 import time
+from functools import lru_cache
 
 
 class Calibration(TypedDict):

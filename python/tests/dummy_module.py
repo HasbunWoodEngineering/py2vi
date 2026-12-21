@@ -678,7 +678,7 @@ def append_numpy_string_value(value: np.str_) -> np.str_:
     """Append text to a NumPy string scalar."""
     return np.str_(value + "_processed")
 
-@lru_cache
+@lru_cache(maxsize=1)
 def run_time_consuming_operation(delay_s: np.int32) -> bool:
     """This function simulates a time consuming operation."""
     time.delay(delay_s)

@@ -1,6 +1,5 @@
 #!/usr/bin/env bash
-# ci-run.sh – runs inside the docker container (Linux/Bash).
-# Call: docker run --rm py2vi-labview-ci bash /workspace/labview/ci-run.sh
+python_version="${1:?Usage: ci-run.sh <python-version>}"
 
 # Call RunVI; store exit code.
 LabVIEWCLI -LabVIEWPath "$LABVIEW_PATH" -OperationName RunVI \
@@ -40,8 +39,8 @@ if [ "$exit_code" -ne 0 ]; then
 fi
 
 # Create venv and install dependencies; stop at the first failure.#
-uv venv /tmp/.venv --python 3.14.10 &&
-  uv pip install --python /tmp/.venv/bin/python numpy qrcode scipy
+uv venv /tmp/.venv --python "$python_version" &&
+  uv pip install --python /tmp/.venv/bin/python -r /tmp/requirements.txt
 exit_code=$?
 
 if [ "$exit_code" -ne 0 ]; then
@@ -63,14 +62,14 @@ python_executable=$(LabVIEWCLI -LabVIEWPath "$LABVIEW_PATH" \
 
 expected_executable="${py2vi_dummy_module_lvlibp_venv%/}/bin/python"
 
-if [ "$python_executable" != *"$expected_executable"* ]; then
+if [[ "$python_executable" != *"$expected_executable"* ]]; then
   echo "Python executable incorrect." >&2
   echo "Expected: $expected_executable" >&2
   echo "Actual:   $python_executable" >&2
   exit 1
 fi
 
-echo "Python executable correct: $python_executable"
+echo "Python executable correct: $expected_executable"
 
 # Run unit tests
 LabVIEWCLI -LabVIEWPath "$LABVIEW_PATH" \

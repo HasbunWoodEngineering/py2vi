@@ -109,6 +109,9 @@ jobs:
       - name: Run tool
         shell: pwsh
         run: |
+          $pplDir = Join-Path $PWD 'end-2-end Test/PPL'
+          New-Item -ItemType Directory -Path $pplDir -Force | Out-Null
+
           $dockerArgs = @('run', '--rm')
 
           if ('${{ matrix.venv }}' -eq 'module') {

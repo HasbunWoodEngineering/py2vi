@@ -243,3 +243,5 @@ packages
 uv.lock
 log.txt
 end-2-end Test/PPL/
+g-secrets-strings.txt
+gitleaks-custom.toml

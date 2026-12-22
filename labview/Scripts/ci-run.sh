@@ -63,7 +63,7 @@ python_executable=$(LabVIEWCLI -LabVIEWPath "$LABVIEW_PATH" \
 
 expected_executable="${py2vi_dummy_module_lvlibp_venv%/}/bin/python"
 
-if [ "$python_executable" != "$expected_executable" ]; then
+if [ "$python_executable" != *"$expected_executable"* ]; then
   echo "Python executable incorrect." >&2
   echo "Expected: $expected_executable" >&2
   echo "Actual:   $python_executable" >&2

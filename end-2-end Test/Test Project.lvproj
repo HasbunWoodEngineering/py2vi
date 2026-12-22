@@ -12,6 +12,9 @@
 		<Property Name="server.vi.callsEnabled" Type="Bool">true</Property>
 		<Property Name="server.vi.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="specify.custom.address" Type="Bool">false</Property>
+		<Item Name="Support" Type="Folder">
+			<Item Name="Get Python Executable.vi" Type="VI" URL="../Support/Get Python Executable.vi"/>
+		</Item>
 		<Item Name="VI Tests" Type="Folder">
 			<Item Name="Test Add Integers.lvclass" Type="LVClass" URL="../VI Tests/Test Add Integers/Test Add Integers.lvclass"/>
 			<Item Name="Test Add Numpy Float32 Values.lvclass" Type="LVClass" URL="../VI Tests/Test Add Numpy Float32 Values/Test Add Numpy Float32 Values.lvclass"/>
@@ -64,6 +67,8 @@
 				<Item Name="Divide Values Input Parameters--cluster.ctl" Type="VI" URL="../PPL/dummy_module.lvlibp/Type Definitions/Divide Values Input Parameters--cluster.ctl"/>
 				<Item Name="Divide Values Output Parameters--cluster.ctl" Type="VI" URL="../PPL/dummy_module.lvlibp/Type Definitions/Divide Values Output Parameters--cluster.ctl"/>
 				<Item Name="ExperimentConfig--cluster.ctl" Type="VI" URL="../PPL/dummy_module.lvlibp/Type Definitions/ExperimentConfig--cluster.ctl"/>
+				<Item Name="Get Python Executable Input Parameters--cluster.ctl" Type="VI" URL="../PPL/dummy_module.lvlibp/Type Definitions/Get Python Executable Input Parameters--cluster.ctl"/>
+				<Item Name="Get Python Executable Output Parameters--cluster.ctl" Type="VI" URL="../PPL/dummy_module.lvlibp/Type Definitions/Get Python Executable Output Parameters--cluster.ctl"/>
 				<Item Name="Increment Integer List Input Parameters--cluster.ctl" Type="VI" URL="../PPL/dummy_module.lvlibp/Type Definitions/Increment Integer List Input Parameters--cluster.ctl"/>
 				<Item Name="Increment Integer List Output Parameters--cluster.ctl" Type="VI" URL="../PPL/dummy_module.lvlibp/Type Definitions/Increment Integer List Output Parameters--cluster.ctl"/>
 				<Item Name="Increment Numpy Float64 Value Input Parameters--cluster.ctl" Type="VI" URL="../PPL/dummy_module.lvlibp/Type Definitions/Increment Numpy Float64 Value Input Parameters--cluster.ctl"/>
@@ -165,6 +170,7 @@
 			<Item Name="divide_values.vi" Type="VI" URL="../PPL/dummy_module.lvlibp/divide_values.vi"/>
 			<Item Name="Error Cluster From Error Code.vi" Type="VI" URL="../PPL/dummy_module.lvlibp/1abvi3w/vi.lib/Utility/error.llb/Error Cluster From Error Code.vi"/>
 			<Item Name="Get File Extension.vi" Type="VI" URL="../PPL/dummy_module.lvlibp/1abvi3w/vi.lib/Utility/libraryn.llb/Get File Extension.vi"/>
+			<Item Name="get_python_executable.vi" Type="VI" URL="../PPL/dummy_module.lvlibp/get_python_executable.vi"/>
 			<Item Name="imagedata.ctl" Type="VI" URL="../PPL/dummy_module.lvlibp/1abvi3w/vi.lib/picture/picture.llb/imagedata.ctl"/>
 			<Item Name="increment_integer_list.vi" Type="VI" URL="../PPL/dummy_module.lvlibp/increment_integer_list.vi"/>
 			<Item Name="increment_numpy_float64_value.vi" Type="VI" URL="../PPL/dummy_module.lvlibp/increment_numpy_float64_value.vi"/>

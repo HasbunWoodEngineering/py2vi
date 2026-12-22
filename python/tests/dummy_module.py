@@ -5,6 +5,7 @@ import qrcode
 from scipy import ndimage, signal
 import time
 from functools import lru_cache
+import sys
 
 
 class Calibration(TypedDict):
@@ -683,3 +684,7 @@ def run_time_consuming_operation(delay_s: np.int32) -> bool:
     """This function simulates a time consuming operation."""
     time.sleep(delay_s)
     return True
+
+def get_python_executable(dummy_input: bool) -> str:
+    """This function returns the python executable path"""
+    return sys.executable

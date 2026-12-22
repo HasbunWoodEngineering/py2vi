@@ -39,6 +39,40 @@ if [ "$exit_code" -ne 0 ]; then
   exit "$exit_code"
 fi
 
+# Create venv and install dependencies; stop at the first failure.#
+uv venv /tmp/.venv --python 3.14.10 &&
+  uv pip install --python /tmp/.venv/bin/python numpy qrcode scipy
+exit_code=$?
+
+if [ "$exit_code" -ne 0 ]; then
+  echo "Failed to set up the Python environment." >&2
+  exit "$exit_code"
+fi
+
+# Verify that the virtual environment exists.
+if [ ! -d /tmp/.venv ]; then
+  echo "Python virtual environment /tmp/.venv not found." >&2
+  exit 1
+fi
+
+# Check used python environment
+python_executable=$(LabVIEWCLI -LabVIEWPath "$LABVIEW_PATH" \
+  -OperationName RunVI \
+  -VIPath "/workspace/end-2-end Test/Support/Get Python Executable.vi" \
+  -Headless)
+
+expected_executable="${py2vi_dummy_module_lvlibp_venv%/}/bin/python"
+
+if [ "$python_executable" != "$expected_executable" ]; then
+  echo "Python executable incorrect." >&2
+  echo "Expected: $expected_executable" >&2
+  echo "Actual:   $python_executable" >&2
+  exit 1
+fi
+
+echo "Python executable correct: $python_executable"
+
+# Run unit tests
 LabVIEWCLI -LabVIEWPath "$LABVIEW_PATH" \
   -OperationName LUnit \
   -Path "/workspace/end-2-end Test" \
@@ -46,6 +80,6 @@ LabVIEWCLI -LabVIEWPath "$LABVIEW_PATH" \
   -Headless
 exit_code=$?
 
-# Always print report, then return the LUnit exit code.
+# Always print report.
 cat /tmp/unit-tests.xml 2>/dev/null || true
 exit "$exit_code"

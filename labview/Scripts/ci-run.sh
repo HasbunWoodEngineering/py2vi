@@ -1,5 +1,26 @@
 #!/usr/bin/env bash
+
+# docker run --rm `
+#   -e py2vi_dummy_module_lvlibp_venv="/tmp/.venv" `
+#   -v "${PWD}/labview:/workspace/labview/" `
+#   --mount "type=tmpfs,destination=/workspace/end-2-end Test/PPL" `
+#   -v "${PWD}/end-2-end Test:/workspace/end-2-end Test/" `
+#   -v "${PWD}/python/analyze.py:/workspace/python/analyze.py" `
+#   -v "${PWD}/python/generate_adapter.py:/workspace/python/generate_adapter.py" `
+#   -v "${PWD}/python/tests/dummy_module.py:/workspace/python/tests/dummy_module.py" `
+#   -v "${PWD}/python/tests/requirements.txt:/tmp/requirements.txt" `
+#   -v "${PWD}/python/templates:/workspace/python/templates" `
+#   py2vi-labview-ci bash -c '/workspace/labview/Scripts/ci-run.sh 3.14.10'
+
 python_version="${1:?Usage: ci-run.sh <python-version>}"
+
+# Prefer the module-specific venv; otherwise use the global venv.
+venv_path="${py2vi_dummy_module_lvlibp_venv:-${py2vi_global_venv:-}}"
+if [ -z "$venv_path" ]; then
+  echo "Neither py2vi_dummy_module_lvlibp_venv nor py2vi_global_venv is set." >&2
+  exit 1
+fi
+python_executable_path="${venv_path%/}/bin/python"
 
 # Call RunVI; store exit code.
 LabVIEWCLI -LabVIEWPath "$LABVIEW_PATH" -OperationName RunVI \
@@ -38,40 +59,52 @@ if [ "$exit_code" -ne 0 ]; then
   exit "$exit_code"
 fi
 
-# Create venv and install dependencies; stop at the first failure.#
-uv venv /tmp/.venv --python "$python_version" &&
-  uv pip install --python /tmp/.venv/bin/python -r /tmp/requirements.txt
-exit_code=$?
-
-if [ "$exit_code" -ne 0 ]; then
-  echo "Failed to set up the Python environment." >&2
-  exit "$exit_code"
+# Create the selected venv only if it does not already exist.
+if [ ! -d "$venv_path" ]; then
+  uv venv "$venv_path" --python "$python_version"
+  exit_code=$?
+  if [ "$exit_code" -ne 0 ]; then
+    echo "Failed to create the Python environment: $venv_path" >&2
+    exit "$exit_code"
+  fi
 fi
 
-# Verify that the virtual environment exists.
-if [ ! -d /tmp/.venv ]; then
-  echo "Python virtual environment /tmp/.venv not found." >&2
+# Verify that the selected venv contains an executable Python.
+if [ ! -x "$python_executable_path" ]; then
+  echo "Python executable not found or not executable: $python_executable_path" >&2
   exit 1
 fi
 
-# Check used python environment
+# Install dependencies in the selected venv.
+uv pip install --python "$python_executable_path" -r /tmp/requirements.txt
+exit_code=$?
+if [ "$exit_code" -ne 0 ]; then
+  echo "Failed to install Python dependencies." >&2
+  exit "$exit_code"
+fi
+
+# Check used Python environment.
 python_executable=$(LabVIEWCLI -LabVIEWPath "$LABVIEW_PATH" \
   -OperationName RunVI \
   -VIPath "/workspace/end-2-end Test/Support/Get Python Executable.vi" \
   -Headless)
+exit_code=$?
+if [ "$exit_code" -ne 0 ]; then
+  echo "Failed to get Python executable." >&2
+  echo "$python_executable" >&2
+  exit "$exit_code"
+fi
 
-expected_executable="${py2vi_dummy_module_lvlibp_venv%/}/bin/python"
-
-if [[ "$python_executable" != *"$expected_executable"* ]]; then
+if [[ "$python_executable" != *"$python_executable_path"* ]]; then
   echo "Python executable incorrect." >&2
-  echo "Expected: $expected_executable" >&2
+  echo "Expected: $python_executable_path" >&2
   echo "Actual:   $python_executable" >&2
   exit 1
 fi
 
-echo "Python executable correct: $expected_executable"
+echo "Python executable correct: $python_executable_path"
 
-# Run unit tests
+# Run unit tests.
 LabVIEWCLI -LabVIEWPath "$LABVIEW_PATH" \
   -OperationName LUnit \
   -Path "/workspace/end-2-end Test" \

@@ -1,7 +1,7 @@
-<VI_Package_Builder_Settings Version="2020.1" Created_Date="2026-11-01 15:34:48" Modified_Date="2026-12-19 23:26:35" Creator="juanj" Comments="" ID="1f92506b8a7e6e2abcc4da7c91b0dae3">
+<VI_Package_Builder_Settings Version="2020.1" Created_Date="2026-11-01 15:34:48" Modified_Date="2026-12-20 14:54:13" Creator="juanj" Comments="" ID="a6bcc3201d72d9656953ccbcde876bbd">
   <Library_General_Settings>
     <Package_File_Name>Hasbun_Wood_Engineering_lib_PY2VI</Package_File_Name>
-    <Library_Version>2.0.0.8</Library_Version>
+    <Library_Version>2.0.0.9</Library_Version>
     <Auto_Increment_Version>false</Auto_Increment_Version>
     <Library_Source_Folder>.</Library_Source_Folder>
     <Library_Output_Folder>..</Library_Output_Folder>

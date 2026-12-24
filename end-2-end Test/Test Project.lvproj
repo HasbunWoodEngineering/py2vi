@@ -16,8 +16,7 @@
 			<Item Name="Get Python Executable.vi" Type="VI" URL="../Support/Get Python Executable.vi"/>
 		</Item>
 		<Item Name="VI Tests" Type="Folder">
-			<Item Name="Test Add Integers.lvclass" Type="LVClass" URL="../VI Tests/Test Add Integers/Test Add Integers.lvclass"/>
-			<Item Name="Test Add Numpy Float32 Values.lvclass" Type="LVClass" URL="../VI Tests/Test Add Numpy Float32 Values/Test Add Numpy Float32 Values.lvclass"/>
+			<Item Name="Test With Defined Inputs.lvclass" Type="LVClass" URL="../VI Tests/Test With Defined Inputs/Test With Defined Inputs.lvclass"/>
 		</Item>
 		<Item Name="dummy_module.lvlibp" Type="LVLibp" URL="../PPL/dummy_module.lvlibp">
 			<Item Name="Constants" Type="Folder">

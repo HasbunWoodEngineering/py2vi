@@ -431,7 +431,7 @@ def invert_numpy_boolean_array(
 def append_numpy_string_array(
     array_in: np.ndarray[tuple[int], np.dtype[np.str_]],
     suffix: str,
-) -> np.ndarray[tuple[int], np.dtype[np.str_]]:
+) -> list[str]:
     """
     Append text to each element in a NumPy string array.
 
@@ -440,9 +440,10 @@ def append_numpy_string_array(
         suffix: Text to append
 
     Returns:
-        NumPy string array with appended text
+        List of strings with appended text
     """
-    return np.char.add(array_in, suffix)
+    return_value = np.char.add(array_in, suffix)
+    return [str(item) for item in return_value]
 
 
 def increment_numpy_u8_array(

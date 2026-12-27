@@ -631,9 +631,9 @@ def create_url_qr_code(
 
 
 # Scalar coverage for every supported NumPy data type.
-def invert_numpy_boolean_value(value: np.bool_) -> np.bool_:
+def invert_numpy_boolean_value(value: np.bool_) -> bool:
     """Invert a NumPy boolean scalar."""
-    return np.bool_(not value)
+    return not bool(value)
 
 
 def increment_numpy_int8_value(value: np.int8) -> np.int8:

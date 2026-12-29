@@ -113,5 +113,16 @@ LabVIEWCLI -LabVIEWPath "$LABVIEW_PATH" \
 exit_code=$?
 
 # Always print report.
-cat /tmp/unit-tests.xml 2>/dev/null || true
+if ! cat /tmp/unit-tests.xml; then
+  echo "Failed to read the LUnit report." >&2
+  if [ "$exit_code" -eq 0 ]; then
+    exit_code=1
+  fi
+elif [ "$exit_code" -eq 0 ]; then
+  grep -Fq 'status="Failed"' /tmp/unit-tests.xml
+  report_status=$?
+  if [ "$report_status" -ne 1 ]; then
+    exit_code=1
+  fi
+fi
 exit "$exit_code"

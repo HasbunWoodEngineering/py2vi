@@ -23,6 +23,8 @@
 				<Property Name="Bld_autoIncrement" Type="Bool">true</Property>
 				<Property Name="Bld_buildCacheID" Type="Str">{48483EED-0733-4367-B475-C94E53D50272}</Property>
 				<Property Name="Bld_buildSpecName" Type="Str">Python Module PPL</Property>
+				<Property Name="Bld_excludeDependentDLLs" Type="Bool">true</Property>
+				<Property Name="Bld_excludeDependentPPLs" Type="Bool">true</Property>
 				<Property Name="Bld_localDestDir" Type="Path">../builds/NI_AB_PROJECTNAME/Python Module PPL</Property>
 				<Property Name="Bld_localDestDirType" Type="Str">relativeToCommon</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{18C536C6-9B4F-42E0-AAA8-4C239DA8CD0F}</Property>
@@ -35,7 +37,7 @@
 				<Property Name="Destination[1].path" Type="Path">../builds/NI_AB_PROJECTNAME/Python Module PPL/python</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
 				<Property Name="PackedLib_callersAdapt" Type="Bool">true</Property>
-				<Property Name="Source[0].itemID" Type="Str">{FF803A00-3ABD-4C07-8DEA-08A753E89BA9}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{521D5D76-97ED-4B32-8F39-893F82D43DFE}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/My Computer/TEMPLATE_LIBRARY.lvlib</Property>

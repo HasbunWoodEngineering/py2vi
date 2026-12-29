@@ -90,8 +90,14 @@ jobs:
           reporter: java-junit
 
   end-2-end-test:
-    name: End-to-end Test
+    name: End-to-end Test (Python ${{ matrix.python }}, ${{ matrix.venv }})
     runs-on: ubuntu-latest
+
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.12.7', '3.14.10']
+        venv: [module, global]
 
     steps:
       - name: Check out repository
@@ -103,13 +109,28 @@ jobs:
       - name: Run tool
         shell: pwsh
         run: |
-            New-Item -ItemType Directory -Force -Path "${PWD}/output" | Out-Null
+          $pplDir = Join-Path $PWD 'end-2-end Test/PPL'
+          New-Item -ItemType Directory -Path $pplDir -Force | Out-Null
 
-            docker run --rm `
-              -v "${PWD}/labview:/workspace/labview/" `
-              -v "${PWD}/python/analyze.py:/workspace/python/analyze.py" `
-              -v "${PWD}/python/generate_adapter.py:/workspace/python/generate_adapter.py" `
-              -v "${PWD}/python/tests/dummy_module.py:/workspace/python/tests/dummy_module.py" `
-              -v "${PWD}/python/templates:/workspace/python/templates" `
-              py2vi-labview-ci bash -c 'LabVIEWCLI -LabVIEWPath "$LABVIEW_PATH" -OperationName RunVI -VIPath /workspace/labview/Launchers/py2vi-lvcli.vi -module /workspace/python/tests/dummy_module.py -output /tmp -log-file /tmp/py2vi_log.txt -Headless; cat /tmp/py2vi_log.txt; LabVIEWCLI -LabVIEWPath "$LABVIEW_PATH" -OperationName ExecuteBuildSpec -ProjectPath /tmp/dummy_module/dummy_module.lvproj -Headless'
+          $dockerArgs = @('run', '--rm')
+
+          if ('${{ matrix.venv }}' -eq 'module') {
+            $dockerArgs += @('-e', 'py2vi_dummy_module_lvlibp_venv=/tmp/.venv')
+          }
+
+          $dockerArgs += @(
+            '--mount', 'type=tmpfs,destination=/workspace/end-2-end Test/PPL'
+            '-v', "${PWD}/end-2-end Test:/workspace/end-2-end Test/:ro"
+            '-v', "${PWD}/labview:/workspace/labview/:ro"
+            '-v', "${PWD}/python/analyze.py:/workspace/python/analyze.py:ro"
+            '-v', "${PWD}/python/generate_adapter.py:/workspace/python/generate_adapter.py:ro"
+            '-v', "${PWD}/python/tests/dummy_module.py:/workspace/python/tests/dummy_module.py:ro"
+            '-v', "${PWD}/python/tests/requirements.txt:/tmp/requirements.txt:ro"
+            '-v', "${PWD}/python/templates:/workspace/python/templates:ro"
+            'py2vi-labview-ci'
+            'bash', '/workspace/labview/Scripts/ci-run.sh', '${{ matrix.python }}'
+          )
+
+          & docker @dockerArgs
+          exit $LASTEXITCODE
 

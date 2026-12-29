@@ -417,4 +417,5 @@ The dependencies listed in `THIRD_PARTY_LICENSES` apply to py2vi itself. The gen
 | -8054 | Project item not found. | |
 | -8053 | Python Executable does not exist. | |
 | -8052 | Invalid venv path | Virtual environment path validation failed. |
+| -8051 | Venv does not exist | The specified virtual environment does not exist. |
 | -8050 | Invalid data type | |

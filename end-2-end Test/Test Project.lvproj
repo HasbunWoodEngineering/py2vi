@@ -16,6 +16,7 @@
 			<Item Name="Get Python Executable.vi" Type="VI" URL="../Support/Get Python Executable.vi"/>
 		</Item>
 		<Item Name="VI Tests" Type="Folder">
+			<Item Name="Python Session Management.lvclass" Type="LVClass" URL="../VI Tests/Python Session Management/Python Session Management.lvclass"/>
 			<Item Name="Test With Defined Inputs.lvclass" Type="LVClass" URL="../VI Tests/Test With Defined Inputs/Test With Defined Inputs.lvclass"/>
 		</Item>
 		<Item Name="dummy_module.lvlibp" Type="LVLibp" URL="../PPL/dummy_module.lvlibp">
